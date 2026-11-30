@@ -6,7 +6,7 @@
 |---|---|
 | Maria Helena Varela Kizerlla Guanaes| 20250033713 |
 | Davi Whagner de Lima Hoffmann | 20250060668|
-| Luccas Melo de Anadrade | 20250030963|
+| Luccas Melo de Andrade | 20250030963|
 
 **Repositório:** https://github.com/helena-varela/sistema-academia
 
